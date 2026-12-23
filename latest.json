@@ -1,8 +1,12 @@
 {
-  "version": "0.3.1",
-  "url": "https://github.com/Samolevrai/Lestia-versions/raw/main/versions/Lestia-0.3.1.zip",
+  "version": "0.4.0",
+  "url": "https://github.com/Samolevrai/Lestia-versions/raw/main/versions/Lestia-0.4.0.zip",
   "notes": {
-    "en": "A tip to keep Lestia in the Dock.",
-    "fr": "Une astuce pour garder Lestia dans le Dock."
+    "en": "Six new pages: suggested clean-up, duplicates, apps, what has grown, photo library and external disks.",
+    "fr": "Six nouveautés : ménage conseillé, doublons, applications, ce qui a grossi, photothèque et disques externes.",
+    "es": "Seis novedades: limpieza sugerida, duplicados, aplicaciones, qué ha crecido, fototeca y discos externos.",
+    "de": "Sechs Neuheiten: Aufräumvorschläge, Duplikate, Programme, was gewachsen ist, Fotomediathek und externe Festplatten.",
+    "it": "Sei novità: pulizia consigliata, doppioni, applicazioni, cosa è cresciuto, libreria di foto e dischi esterni.",
+    "pt-BR": "Seis novidades: limpeza sugerida, duplicados, aplicativos, o que cresceu, fototeca e discos externos."
   }
 }

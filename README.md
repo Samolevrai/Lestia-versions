@@ -8,7 +8,7 @@
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="screenshot-dark.png">
-  <img src="screenshot.png" alt="Lestia showing the folders of a Mac as coloured blocks">
+  <img src="screenshot.png" alt="Lestia suggesting what to clean up, in coloured blocks">
 </picture>
 
 <p align="center"><sub>Shown with example data.</sub></p>
