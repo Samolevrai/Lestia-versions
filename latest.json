@@ -1,12 +1,44 @@
 {
-  "version": "0.4.0",
-  "url": "https://github.com/Samolevrai/Lestia-versions/raw/main/versions/Lestia-0.4.0.zip",
+  "version": "0.4.1",
+  "url": "https://github.com/Samolevrai/Lestia-versions/raw/main/versions/Lestia-0.4.1.zip",
   "notes": {
-    "en": "Six new pages: suggested clean-up, duplicates, apps, what has grown, photo library and external disks.",
-    "fr": "Six nouveautés : ménage conseillé, doublons, applications, ce qui a grossi, photothèque et disques externes.",
-    "es": "Seis novedades: limpieza sugerida, duplicados, aplicaciones, qué ha crecido, fototeca y discos externos.",
-    "de": "Sechs Neuheiten: Aufräumvorschläge, Duplikate, Programme, was gewachsen ist, Fotomediathek und externe Festplatten.",
-    "it": "Sei novità: pulizia consigliata, doppioni, applicazioni, cosa è cresciuto, libreria di foto e dischi esterni.",
-    "pt-BR": "Seis novidades: limpeza sugerida, duplicados, aplicativos, o que cresceu, fototeca e discos externos."
+    "en": "A large window when a new version comes out, what is new, listed point by point, a reminder in the sidebar if you choose Later.",
+    "fr": "Une grande fenêtre quand une nouvelle version sort, la liste des nouveautés, point par point, un rappel dans la barre si tu choisis « Plus tard ».",
+    "es": "Una ventana grande cuando sale una nueva versión, las novedades, punto por punto, un recordatorio en la barra si eliges «Más tarde».",
+    "de": "Ein großes Fenster, wenn eine neue Version erscheint, alle Neuheiten Punkt für Punkt, eine Erinnerung in der Seitenleiste, wenn du „Später“ wählst.",
+    "it": "Una grande finestra quando esce una nuova versione, le novità, punto per punto, un promemoria nella barra se scegli «Più tardi».",
+    "pt-BR": "Uma janela grande quando sai uma nova versão, as novidades, ponto por ponto, um lembrete na barra se você escolher “Mais tarde”."
+  },
+  "changes": {
+    "en": [
+      "A large window when a new version comes out",
+      "What is new, listed point by point",
+      "A reminder in the sidebar if you choose Later"
+    ],
+    "fr": [
+      "Une grande fenêtre quand une nouvelle version sort",
+      "La liste des nouveautés, point par point",
+      "Un rappel dans la barre si tu choisis « Plus tard »"
+    ],
+    "es": [
+      "Una ventana grande cuando sale una nueva versión",
+      "Las novedades, punto por punto",
+      "Un recordatorio en la barra si eliges «Más tarde»"
+    ],
+    "de": [
+      "Ein großes Fenster, wenn eine neue Version erscheint",
+      "Alle Neuheiten Punkt für Punkt",
+      "Eine Erinnerung in der Seitenleiste, wenn du „Später“ wählst"
+    ],
+    "it": [
+      "Una grande finestra quando esce una nuova versione",
+      "Le novità, punto per punto",
+      "Un promemoria nella barra se scegli «Più tardi»"
+    ],
+    "pt-BR": [
+      "Uma janela grande quando sai uma nova versão",
+      "As novidades, ponto por ponto",
+      "Um lembrete na barra se você escolher “Mais tarde”"
+    ]
   }
 }
