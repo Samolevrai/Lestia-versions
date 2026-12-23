@@ -1,44 +1,44 @@
 {
-  "version": "0.4.1",
-  "url": "https://github.com/Samolevrai/Lestia-versions/raw/main/versions/Lestia-0.4.1.zip",
+  "version": "0.5.0",
+  "url": "https://github.com/Samolevrai/Lestia-versions/raw/main/versions/Lestia-0.5.0.zip",
   "notes": {
-    "en": "A large window when a new version comes out, what is new, listed point by point, a reminder in the sidebar if you choose Later.",
-    "fr": "Une grande fenêtre quand une nouvelle version sort, la liste des nouveautés, point par point, un rappel dans la barre si tu choisis « Plus tard ».",
-    "es": "Una ventana grande cuando sale una nueva versión, las novedades, punto por punto, un recordatorio en la barra si eliges «Más tarde».",
-    "de": "Ein großes Fenster, wenn eine neue Version erscheint, alle Neuheiten Punkt für Punkt, eine Erinnerung in der Seitenleiste, wenn du „Später“ wählst.",
-    "it": "Una grande finestra quando esce una nuova versione, le novità, punto per punto, un promemoria nella barra se scegli «Più tardi».",
-    "pt-BR": "Uma janela grande quando sai uma nova versão, as novidades, ponto por ponto, um lembrete na barra se você escolher “Mais tarde”."
+    "en": "Search any file in the whole Mac, find similar photos and keep the sharpest, settings for language, appearance and updates.",
+    "fr": "Cherche un fichier dans tout le Mac, retrouve les photos semblables et garde la plus nette, une page Réglages : langue, apparence et mises à jour.",
+    "es": "Busca un archivo en todo el Mac, encuentra las fotos similares y conserva la más nítida, una página de ajustes: idioma, apariencia y actualizaciones.",
+    "de": "Dateien auf dem ganzen Mac suchen, ähnliche Fotos finden und das schärfste behalten, einstellungen für Sprache, Aussehen und Updates.",
+    "it": "Cerca un file in tutto il Mac, trova le foto simili e tieni la più nitida, una pagina di impostazioni: lingua, aspetto e aggiornamenti.",
+    "pt-BR": "Busque um arquivo no Mac inteiro, encontre fotos parecidas e mantenha a mais nítida, uma página de ajustes: idioma, aparência e atualizações."
   },
   "changes": {
     "en": [
-      "A large window when a new version comes out",
-      "What is new, listed point by point",
-      "A reminder in the sidebar if you choose Later"
+      "Search any file in the whole Mac",
+      "Find similar photos and keep the sharpest",
+      "Settings for language, appearance and updates"
     ],
     "fr": [
-      "Une grande fenêtre quand une nouvelle version sort",
-      "La liste des nouveautés, point par point",
-      "Un rappel dans la barre si tu choisis « Plus tard »"
+      "Cherche un fichier dans tout le Mac",
+      "Retrouve les photos semblables et garde la plus nette",
+      "Une page Réglages : langue, apparence et mises à jour"
     ],
     "es": [
-      "Una ventana grande cuando sale una nueva versión",
-      "Las novedades, punto por punto",
-      "Un recordatorio en la barra si eliges «Más tarde»"
+      "Busca un archivo en todo el Mac",
+      "Encuentra las fotos similares y conserva la más nítida",
+      "Una página de ajustes: idioma, apariencia y actualizaciones"
     ],
     "de": [
-      "Ein großes Fenster, wenn eine neue Version erscheint",
-      "Alle Neuheiten Punkt für Punkt",
-      "Eine Erinnerung in der Seitenleiste, wenn du „Später“ wählst"
+      "Dateien auf dem ganzen Mac suchen",
+      "Ähnliche Fotos finden und das schärfste behalten",
+      "Einstellungen für Sprache, Aussehen und Updates"
     ],
     "it": [
-      "Una grande finestra quando esce una nuova versione",
-      "Le novità, punto per punto",
-      "Un promemoria nella barra se scegli «Più tardi»"
+      "Cerca un file in tutto il Mac",
+      "Trova le foto simili e tieni la più nitida",
+      "Una pagina di impostazioni: lingua, aspetto e aggiornamenti"
     ],
     "pt-BR": [
-      "Uma janela grande quando sai uma nova versão",
-      "As novidades, ponto por ponto",
-      "Um lembrete na barra se você escolher “Mais tarde”"
+      "Busque um arquivo no Mac inteiro",
+      "Encontre fotos parecidas e mantenha a mais nítida",
+      "Uma página de ajustes: idioma, aparência e atualizações"
     ]
   }
 }
