@@ -4,7 +4,7 @@
 
 <p align="center">See what takes up space on your Mac, and make it lighter.</p>
 
-<p align="center"><a href="https://github.com/Samolevrai/Lestia-versions/releases/latest"><b>Download the latest version</b></a></p>
+<p align="center"><a href="https://github.com/Samolevrai/Lestia-versions/raw/main/Lestia.dmg"><b>Download the latest version</b></a></p>
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="screenshot-dark.png">
@@ -31,7 +31,7 @@ Lestia is in early development. Keep a backup of what matters.
 
 Cette page contient les téléchargements de Lestia. L'appli la lit aussi pour te prévenir quand il y a une nouvelle version.
 
-1. [Télécharge le `.dmg`](https://github.com/Samolevrai/Lestia-versions/releases/latest) et ouvre-le.
+1. [Télécharge le `.dmg`](https://github.com/Samolevrai/Lestia-versions/raw/main/Lestia.dmg) et ouvre-le.
 2. Glisse le ballon vers Applications.
 3. Ouvre Lestia. macOS la bloque la première fois, parce que l'appli n'est pas encore validée par Apple : va dans **Réglages Système > Confidentialité et sécurité** et clique sur **Ouvrir quand même**.
 
