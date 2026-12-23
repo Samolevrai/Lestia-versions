@@ -1,8 +1,8 @@
 {
-  "version": "0.3.0",
-  "url": "https://github.com/Samolevrai/Lestia-versions/raw/main/versions/Lestia-0.3.0.zip",
+  "version": "0.3.1",
+  "url": "https://github.com/Samolevrai/Lestia-versions/raw/main/versions/Lestia-0.3.1.zip",
   "notes": {
-    "en": "First version with a real installation and updates from inside the app.",
-    "fr": "Première version avec une vraie installation et la mise à jour dans l’appli."
+    "en": "A tip to keep Lestia in the Dock.",
+    "fr": "Une astuce pour garder Lestia dans le Dock."
   }
 }
