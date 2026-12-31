@@ -1,44 +1,44 @@
 {
-  "version": "0.5.0",
-  "url": "https://github.com/Samolevrai/Lestia-versions/raw/main/versions/Lestia-0.5.0.zip",
+  "version": "0.6.0",
+  "url": "https://github.com/Samolevrai/Lestia-versions/raw/main/versions/Lestia-0.6.0.zip",
   "notes": {
-    "en": "Search any file in the whole Mac, find similar photos and keep the sharpest, settings for language, appearance and updates.",
-    "fr": "Cherche un fichier dans tout le Mac, retrouve les photos semblables et garde la plus nette, une page Réglages : langue, apparence et mises à jour.",
-    "es": "Busca un archivo en todo el Mac, encuentra las fotos similares y conserva la más nítida, una página de ajustes: idioma, apariencia y actualizaciones.",
-    "de": "Dateien auf dem ganzen Mac suchen, ähnliche Fotos finden und das schärfste behalten, einstellungen für Sprache, Aussehen und Updates.",
-    "it": "Cerca un file in tutto il Mac, trova le foto simili e tieni la più nitida, una pagina di impostazioni: lingua, aspetto e aggiornamenti.",
-    "pt-BR": "Busque um arquivo no Mac inteiro, encontre fotos parecidas e mantenha a mais nítida, uma página de ajustes: idioma, aparência e atualizações."
+    "en": "Export all your photos, those of iCloud included, sorted by month or by day, as originals or in JPG, the next export only adds the new photos.",
+    "fr": "Exporte toutes tes photos, celles d’iCloud comprises, triées par mois ou par jour, en originaux ou en JPG, l’export suivant n’ajoute que les nouvelles photos.",
+    "es": "Exporta todas tus fotos, incluidas las de iCloud, ordenadas por mes o por día, en originales o en JPG, la siguiente exportación solo añade las fotos nuevas.",
+    "de": "Alle Fotos exportieren, auch die aus iCloud, nach Monat oder Tag sortiert, als Originale oder JPG, der nächste Export fügt nur die neuen Fotos hinzu.",
+    "it": "Esporta tutte le tue foto, comprese quelle di iCloud, ordinate per mese o per giorno, in originale o in JPG, l’esportazione successiva aggiunge solo le foto nuove.",
+    "pt-BR": "Exporte todas as suas fotos, incluindo as do iCloud, organizadas por mês ou por dia, em originais ou em JPG, a exportação seguinte só acrescenta as fotos novas."
   },
   "changes": {
     "en": [
-      "Search any file in the whole Mac",
-      "Find similar photos and keep the sharpest",
-      "Settings for language, appearance and updates"
+      "Export all your photos, those of iCloud included",
+      "Sorted by month or by day, as originals or in JPG",
+      "The next export only adds the new photos"
     ],
     "fr": [
-      "Cherche un fichier dans tout le Mac",
-      "Retrouve les photos semblables et garde la plus nette",
-      "Une page Réglages : langue, apparence et mises à jour"
+      "Exporte toutes tes photos, celles d’iCloud comprises",
+      "Triées par mois ou par jour, en originaux ou en JPG",
+      "L’export suivant n’ajoute que les nouvelles photos"
     ],
     "es": [
-      "Busca un archivo en todo el Mac",
-      "Encuentra las fotos similares y conserva la más nítida",
-      "Una página de ajustes: idioma, apariencia y actualizaciones"
+      "Exporta todas tus fotos, incluidas las de iCloud",
+      "Ordenadas por mes o por día, en originales o en JPG",
+      "La siguiente exportación solo añade las fotos nuevas"
     ],
     "de": [
-      "Dateien auf dem ganzen Mac suchen",
-      "Ähnliche Fotos finden und das schärfste behalten",
-      "Einstellungen für Sprache, Aussehen und Updates"
+      "Alle Fotos exportieren, auch die aus iCloud",
+      "Nach Monat oder Tag sortiert, als Originale oder JPG",
+      "Der nächste Export fügt nur die neuen Fotos hinzu"
     ],
     "it": [
-      "Cerca un file in tutto il Mac",
-      "Trova le foto simili e tieni la più nitida",
-      "Una pagina di impostazioni: lingua, aspetto e aggiornamenti"
+      "Esporta tutte le tue foto, comprese quelle di iCloud",
+      "Ordinate per mese o per giorno, in originale o in JPG",
+      "L’esportazione successiva aggiunge solo le foto nuove"
     ],
     "pt-BR": [
-      "Busque um arquivo no Mac inteiro",
-      "Encontre fotos parecidas e mantenha a mais nítida",
-      "Uma página de ajustes: idioma, aparência e atualizações"
+      "Exporte todas as suas fotos, incluindo as do iCloud",
+      "Organizadas por mês ou por dia, em originais ou em JPG",
+      "A exportação seguinte só acrescenta as fotos novas"
     ]
   }
 }
